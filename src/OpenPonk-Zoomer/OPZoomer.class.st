@@ -218,9 +218,10 @@ OPZoomer >> initializePresenters [
 
 { #category : 'initialization' }
 OPZoomer >> initializeWindow: aWindowPresenter [
+
 	super initializeWindow: aWindowPresenter.
 	aWindowPresenter
-		title: self title;
+		title: self windowTitle;
 		initialExtent: 400 @ 400
 ]
 

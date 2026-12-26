@@ -150,7 +150,7 @@ OPZoomerTest >> testCanOpenWindow [
 	window := zoomer asWindow.
 	self assert: window class identicalTo: SpWindowPresenter.
 	self assert: window presenter identicalTo: zoomer.
-	self denyEmpty: zoomer title
+	self denyEmpty: zoomer windowTitle
 ]
 
 { #category : 'tests' }
@@ -371,10 +371,11 @@ OPZoomerTest >> testTargetZoomDropListPrefillsCurrentZoom [
 
 { #category : 'tests' }
 OPZoomerTest >> testWindowTitle [
+
 	zoomer := OPZoomer new.
 	window := zoomer asWindow.
-	self assert: window title equals: zoomer title.
-	self deny: window title equals: 'Unnamed Window'
+	self assert: window title equals: zoomer windowTitle.
+	self assert: window title equals: 'Zoomer: Display Scaling'
 ]
 
 { #category : 'running' }
